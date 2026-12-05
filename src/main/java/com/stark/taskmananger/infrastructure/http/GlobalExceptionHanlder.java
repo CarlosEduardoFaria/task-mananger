@@ -38,19 +38,19 @@ public class GlobalExceptionHanlder {
         return errors;
     }
 
-    @ExceptionHandler(MethodArgumentNotValidException.class)
-    @ResponseStatus(HttpStatus.BAD_REQUEST)
-    public ResponseEntity<Map<String, String>> handleMethodArgumentNotValidExceptionLambda(MethodArgumentNotValidException ex) {
-
-        Map<String, String> errors = ex.getBindingResult().getFieldErrors().stream()
-                .collect(Collectors.toMap(
-                        FieldError::getField,
-                        error -> error.getDefaultMessage() != null ? error.getDefaultMessage() : "Valor inválido",
-                        (mensagemExistente, novaMensagem) -> mensagemExistente + "; " + novaMensagem
-                ));
-        return ResponseEntity
-                .status(HttpStatus.BAD_REQUEST)
-                .body(errors);
-    }
+//    @ExceptionHandler(MethodArgumentNotValidException.class)
+//    @ResponseStatus(HttpStatus.BAD_REQUEST)
+//    public ResponseEntity<Map<String, String>> handleMethodArgumentNotValidExceptionLambda(MethodArgumentNotValidException ex) {
+//
+//        Map<String, String> errors = ex.getBindingResult().getFieldErrors().stream()
+//                .collect(Collectors.toMap(
+//                        FieldError::getField,
+//                        error -> error.getDefaultMessage() != null ? error.getDefaultMessage() : "Valor inválido",
+//                        (mensagemExistente, novaMensagem) -> mensagemExistente + "; " + novaMensagem
+//                ));
+//        return ResponseEntity
+//                .status(HttpStatus.BAD_REQUEST)
+//                .body(errors);
+//    }
 
 }

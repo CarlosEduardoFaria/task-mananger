@@ -1,0 +1,7 @@
+== Criar Tarefa
+
+Cria uma nova tarefa.Cria
+
+=== Requisicão
+
+include::{snippets}/create-task/curl-request.adoc[]

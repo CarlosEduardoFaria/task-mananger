@@ -65,7 +65,7 @@ public abstract class TaskRepositoryTest {
         var taskId = task.getId();
 
         //When
-        repository.delete(task);
+        repository.delete(task.getId());
         Optional<Task> result = repository.findById(taskId);
 
         //Then

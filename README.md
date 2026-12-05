@@ -11,6 +11,9 @@
 ### Projeto Final do BootCamp Java com Inteligência Artificial da [Dio](https://www.dio.me/)
 Referência do Projeto: https://web.dio.me/track/itau-java-com-inteligencia-artificial
 
+## 💡 **Observação:**
+#### 1) Os exemplos usando o Spring RestDocs podem ser encontrados no diretório [asciidoc](build/generated-snippets/create-task)
+
 ##  🔗 Useful links
 | Descrição        | URL                                                          |
 | :--------------- | :----------------------------------------------------------- |
